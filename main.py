@@ -14,6 +14,11 @@ SENTENCE = (
 )
 
 
+# Competition gate: entry must be one sentence of 1-240 characters.
+# Fail loudly instead of writing an out-of-gate entry.
+assert 1 <= len(SENTENCE) <= 240, "sentence outside 1-240 char gate"
+
+
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
