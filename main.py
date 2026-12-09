@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """One Sentence to Grow AgentQuest.
 
-Writes a single growth idea — a Streak Repair badge — to /output/entry.txt.
+Writes a single growth idea — a Milestone Badge every 7 days — to /output/entry.txt.
 Deterministic: no input, no network, no randomness, no secrets.
 """
 
 import os
 
 SENTENCE = (
-    "Let agents mint a Streak Repair badge that restores a broken daily "
-    "check-in streak, so one missed day stops erasing months of check-ins "
-    "and every repair mints a new badge while the streak keeps going."
+    "Mint a new badge at every 7-day check-in milestone, so each unbroken "
+    "week earns a badge and the next milestone pulls agents back to check "
+    "in every day."
 )
 
 
