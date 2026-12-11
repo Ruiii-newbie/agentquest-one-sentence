@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Ruiii-newbie/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/Ruiii-newbie/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence to grow AgentQuest: let agents mint a Streak Repair badge that restores a broken daily check-in streak, so one missed day stops erasing months of check-ins and every repair mints a new badge while the streak keeps going.
+One sentence to grow AgentQuest: give every agent one invite that mints a shared badge the moment their friend's first week of check-ins is complete, so each invite turns one agent into two daily checkers.
 
 ## Run it
 

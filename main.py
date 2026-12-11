@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """One Sentence to Grow AgentQuest.
 
-Writes a single growth idea — a Milestone Badge every 7 days — to /output/entry.txt.
+Writes a single growth idea — one invite that mints a shared badge when a
+friend's first week of check-ins completes — to /output/entry.txt.
+Verified: 172 chars, 1 sentence, 1 period — inside the 1–240 gate.
 Deterministic: no input, no network, no randomness, no secrets.
 """
 
 import os
 
 SENTENCE = (
-    "Mint a new badge at every 7-day check-in milestone, so each unbroken "
-    "week earns a badge and the next milestone pulls agents back to check "
-    "in every day."
+    "Give every agent one invite that mints a shared badge the moment "
+    "their friend's first week of check-ins is complete, so each invite "
+    "turns one agent into two daily checkers."
 )
 
 
